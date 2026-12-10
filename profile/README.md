@@ -25,11 +25,20 @@ Install only the highest layer your project needs—upstream modules and depende
 
 ## 🚀 Get Started
 
+The preferred way to start a new `@nuxtify/cms` site is the official [**Nuxtify Starter**](https://github.com/nuxtify-dev/starter) template—pre-wired with content schemas, `AGENTS.md`, Vuetify config, and ready-to-go **Cloudflare Workers + NuxtHub D1** deployment (while remaining a standard Nuxt project you can deploy anywhere):
+
 ```bash
-# Add the CMS (recommended for marketing sites, blogs, and docs)
+# Scaffold a new @nuxtify/cms project (recommended)
+npx giget@latest gh:nuxtify-dev/starter my-site
+cd my-site
+npm install
+
+# Or add @nuxtify/cms to an existing Nuxt project
 npx nuxt module add @nuxtify/cms
 ```
 
+- **[Nuxtify Starter](https://github.com/nuxtify-dev/starter)** — Official `@nuxtify/cms` starter template (Cloudflare-ready, deploy anywhere)
+- **[Build with AI](https://nuxtify.dev/docs/getting-started/build-with-ai)** — One-prompt quickstart, `AGENTS.md`, and `/llms.txt` for Claude Code, Antigravity, and Codex
 - **[Why Nuxtify?](https://nuxtify.dev/why-nuxtify)** — Generating code is cheap; maintaining it isn't
 - **[Documentation](https://nuxtify.dev/docs)** — Installation, progressive-upgrading guides, and API references
 - **[Playgrounds](https://nuxtify.dev/docs/getting-started/playgrounds)** — Try each module directly in your browser on StackBlitz
